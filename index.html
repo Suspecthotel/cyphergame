@@ -176,6 +176,7 @@ Explaination: <br>
  
 
  function checkpsw3(x){
+  if(x=="psw3"){return "GOOD TRY, THIS WOULD HAVE RETURNED THE PASSWORD! But luckily I built a safeguard here";}
 let ret="";
   try{
 eval( "if("+x+"== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+"+x+";}");
@@ -195,6 +196,7 @@ eval( "if("+x+"== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+
  
 
  function checkpsw3(x){<br>
+  if(x=="psw3"){return "";}<br>
 let ret="";<br>
    try{<br>
 eval( "if("+x+"== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+"+x+";}");<br>
