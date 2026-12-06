@@ -5,15 +5,15 @@
 </head>
 <body>
 
-  
+<!--  no 1                                           -->
 <script>
- function calculate(x){
+ function calculate1(x){
    let res = "";
    for(let i=0; i<x.length; i++){
-     res =res +  String.fromCharCode( -(x.charCodeAt(i) - 97) + 25 + 97);
+      res =res +  String.fromCharCode( -(x.charCodeAt(i) - 97) + 25 + 97);
    }
        
-   document.getElementById("output").innerHTML =  res;
+   document.getElementById("output1").innerHTML =  res;
    return res;
 };
 </script>
@@ -22,13 +22,38 @@
   
   
   
-<input type="text" id="message"placeholder="Enter your original message" onkeydown="calculate(document.getElementById('message').value)">
+<input type="text" id="message1"placeholder="Enter your original message1. Allowed input: letters a-z. Only small letters." onkeydown="calculate1(document.getElementById('message1').value)">
 
-<button onclick="calculate(document.getElementById('message').value)">Calc</button>
+<button onclick="calculate1(document.getElementById('message1').value)">Calc</button>
 
-<p id="output">\n</p>
+<p id="output1">allowed input: letters a-z . Only small letters. \n Hint: this cypher changes at each input character independently from previous/later characters. </p>
+<!-- No 1 end                                            --> 
+
+  _________________________________________________________________________________________________________
+
+  <!--  no 2                                           -->
+<script>
+ function calculate2(x){
+   let res = "";
+   for(let i=1; i<x.length; i++){
+     res =res +  String.fromCharCode( (x.charCodeAt(i)-97 + x.charCodeAt(i-1)-97 )%25 + 97  );
+   }
+       
+   document.getElementById("output2").innerHTML =  res;
+   return res;
+};
+</script>
   
 
+  
+<input type="text" id="message2"placeholder="Enter your original message 2" onkeydown="calculate2(document.getElementById('message2').value)">
+
+<button onclick="calculate1(document.getElementById('message2').value)">Calc</button>
+
+<p id="output2">abc</p>
+<!-- No 2 end                                            -->
+  
+  ______________________________________________________________________________________________________________
   
 </body>
 </html>
