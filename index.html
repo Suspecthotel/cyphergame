@@ -63,6 +63,16 @@ let length = Math.floor( Math.random() *3+4 );
   <br>
 <p id="comp1"></p>
 </div>
+
+
+ <br>
+  <button onclick="document.getElementById('hint1').style.visibility = 'visible';">SHOW HINT FOR 1 </button>
+<div id="hint1" style="visibility: hidden; border-style:solid">
+<br><br>
+ hint for 1: This Encryption is a bijection per letter: <br>
+ each input letter has exactly ONE output letter & vice versa and is INDEPENDENT from the letters before or after. 
+ <br><br>
+</div>
 <!-- No 1 end                                            --> 
 
  <br><br><br><p>__________________________________________________________________________________________________________________________________</p>p<br>
@@ -116,6 +126,21 @@ let length = Math.floor( Math.random() *3+4 );
   <br>
 <p id="comp2"><p>  
 
+<br>
+  <button onclick="document.getElementById('hint2').style.visibility = 'visible';">SHOW HINT FOR 2 </button>
+<div id="hint2" style="visibility: hidden; border-style:solid">
+<br><br>
+
+   <button onclick="document.getElementById('hint2.2').style.visibility = 'visible';">SHOW HINT FOR 2.2 </button>
+<div id="hint2.2" style="visibility: hidden; border-style:solid">
+<br><br>
+ hint2 for 2: try going through the alphabet and making ever bigger jumps.  What letters are dependent on what? 
+ <br><br>
+</div>
+
+ 
+ hint for 2: Choose a word. Only change select letters and see where the word changes. 
+ <br><br>
 </div>
 <!-- No 2 end                                            -->
    <br><br><br><p>__________________________________________________________________________________________________________________________________</p>p<br>
@@ -148,7 +173,7 @@ return ret;
  <button onclick="document.getElementById('code3').style.visibility = 'visible';">SHOW THE JAVASCRIPT CODE FOR TASK 3 </button>
 <div id="code3" style="visibility: hidden; border-style:solid">
 <br><br>
- let psw3=passwordgen(); // creates a random password. Stored into psw3. <br><br><br><br>
+ let psw3=passwordgen(); // Your password to get. Stored into psw3. <br><br><br><br>
  
 
  function checkpsw3(x){<br>
