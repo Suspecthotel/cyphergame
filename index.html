@@ -49,7 +49,7 @@ let length = Math.floor( Math.random() *3+3 );
   
 
   The encriptor machine: enter any password, output its encrypted version: <br>
-<input style="width:70%;" type="text" id="message1"placeholder="Allowed input: letters a-z. Only small letters." onkeydown="document.getElementById('output1').innerHTML = calculate1(document.getElementById('message1').value)">
+<input style="width:70%;" type="text" id="message1"placeholder="Allowed input: letters a-z. Only small letters." oninput="document.getElementById('output1').innerHTML = calculate1(document.getElementById('message1').value)">
 
 <button onclick="document.getElementById('output1').innerHTML = calculate1(document.getElementById('message1').value)">Calc</button>
 <br>
@@ -59,7 +59,7 @@ let length = Math.floor( Math.random() *3+3 );
  Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
  <p id="encryptedpsw1"></p>
  <br>
- <input style="width:70%;" type="text" id="psw1" placeholder="Allowed input: letters a-z. Only small letters. password." onkeydown="document.getElementById('comp1').innerHTML =checkpsw1(document.getElementById('psw1').value);">
+ <input style="width:70%;" type="text" id="psw1" placeholder="Allowed input: letters a-z. Only small letters. password." oninput="document.getElementById('comp1').innerHTML =checkpsw1(document.getElementById('psw1').value);">
   <br>
 <p id="comp1"></p>
 </div>
@@ -101,7 +101,7 @@ let length = Math.floor( Math.random() *3+3 );
  <br>
 
    The encriptor machine: enter any password, output its encrypted version: <br>
-<input style="width:70%;" type="text" id="message2" placeholder="allowed input: characters a-z . Only small characters, not 'A'." onkeydown="document.getElementById('output2').innerHTML =  calculate2(document.getElementById('message2').value)">
+<input style="width:70%;" type="text" id="message2" placeholder="allowed input: characters a-z . Only small characters, not 'A'." oninput="document.getElementById('output2').innerHTML =  calculate2(document.getElementById('message2').value)">
 
 <button onclick="document.getElementById('output2').innerHTML = calculate2(document.getElementById('message2').value)">Calc</button>
 
@@ -112,7 +112,7 @@ let length = Math.floor( Math.random() *3+3 );
  Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
  <p id="encryptedpsw2"></p>
  <br>
- <input style="width:70%;" type="text" id="psw2" placeholder="Allowed input: letters a-z. Only small letters. password." onkeydown="document.getElementById('comp2').innerHTML =checkpsw2(document.getElementById('psw2').value);">
+ <input style="width:70%;" type="text" id="psw2" placeholder="Allowed input: letters a-z. Only small letters. password." oninput="document.getElementById('comp2').innerHTML =checkpsw2(document.getElementById('psw2').value);">
   <br>
 <p id="comp2"><p>  
 
@@ -135,8 +135,10 @@ let length = Math.floor( Math.random() *3+3 );
  
 
  function checkpsw3(x){
- if(x == psw3){return "TRUE, it was "+ psw2} return "NOT EQUAL to "+ x;
-}
+let ret="";
+eval( "if(x== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+x;}");
+return ret;
+ }
   
 </script>
 
@@ -145,13 +147,16 @@ let length = Math.floor( Math.random() *3+3 );
 
  <button onclick="document.getElementById('code3').style.visibility = 'visible';">SHOW THE JAVASCRIPT CODE FOR TASK 3 </button>
 <div id="code3" style="visibility: hidden; border-style:solid">
+<br><br>
+ let psw3=passwordgen();<br><br><br>
  
-<br>
- let psw3=passwordgen(); <br>
-<br>
+
  function checkpsw3(x){<br>
- if(x == psw3){return "TRUE, it was "+ psw3} return "NOT EQUAL to "+ x;<br>
-}<br>
+let ret="";<br>
+eval( "if(x== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+x;}");<br>
+return ret;<br>
+ }<br>
+  <br>
 <br>
  <br>
  NOTE: The return value of checkpsw3 will be printed out below. <br>
@@ -159,13 +164,13 @@ let length = Math.floor( Math.random() *3+3 );
  
 
 <br><br><br>
- <input style="width:70%;" type="text" id="psw3" placeholder="Allowed input: EVERYTHING" onkeydown="document.getElementById('comp3').innerHTML =checkpsw3(document.getElementById('psw3').value);">
-  <br>
+ <input style="width:70%;" type="text" id="psw3" placeholder="Allowed input: EVERYTHING" oninput="document.getElementById('comp3').innerHTML =checkpsw3(document.getElementById('psw3').value);">
+  <br><br>
 <p id="comp3"></p>
 
  
 </div>
 
-  <br><br>  <br><br>  <br><br>  <br><br>  <br><br> 
+  <br><br>  <br><br>  <br><br>  <br><br>  <br><br>  <br><br> 
 </body>
 </html>
