@@ -34,7 +34,7 @@ function checkpsw1(x){
  
  function passwordgen(){
  let psw = "";
-let length = Math.floor( Math.random() *5+4 );
+let length = Math.floor( Math.random() *3+3 );
   let i =0;
   while(i<length){
    psw +=  String.fromCharCode( Math.floor( Math.random() *25 )+97 );
@@ -63,7 +63,7 @@ let length = Math.floor( Math.random() *5+4 );
  
 <!-- No 1 end                                            --> 
 
- <br><br><br> __________________________________________________________________________________________________________________________________<br>
+ <br><br><br><p>__________________________________________________________________________________________________________________________________</p>p<br>
  -wall
  <br>__________________________________________________________________________________________________________________________________<br>
   -wall 
@@ -71,7 +71,7 @@ let length = Math.floor( Math.random() *5+4 );
   -wall
  <br> __________________________________________________________________________________________________________________________________<br><br><br>
 
- GIESS THE PASSWORD NO 2:
+
   <!--  no 2                                           -->
 <script>
  let psw2=passwordgen();
@@ -92,9 +92,10 @@ let length = Math.floor( Math.random() *5+4 );
  if(x == psw2){return "TRUE, it was "+ psw2} return "NOT EQUAL to "+ x;
 }
 
- 
 </script>
-  
+
+   GUESS THE PASSWORD NO 2: 
+ <br>
 
    The encriptor machine: enter any password, output its encrypted version: <br>
 <input style="width:70%;" type="text" id="message2" placeholder="allowed input: characters a-z . Only small characters, not 'A'." onkeydown="document.getElementById('output2').innerHTML =  calculate2(document.getElementById('message2').value)">
