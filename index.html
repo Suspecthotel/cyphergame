@@ -56,13 +56,13 @@ let length = Math.floor( Math.random() *3+4 );
 <p id="output1">allowed input: letters a-z . Only small letters. \n Hint: this cypher changes at each input character independently from previous/later characters. </p>
 
  <br><br> 
- Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
+ Guess the PASSWORD here. The original password AFTER being encrypted is: 
  <p id="encryptedpsw1"></p>
  <br>
  <input style="width:70%;" type="text" id="psw1" placeholder="Allowed input: letters a-z. Only small letters. password." oninput="document.getElementById('comp1').innerHTML =checkpsw1(document.getElementById('psw1').value);">
   <br>
 <p id="comp1"></p>
-</div>
+
 
 
  <br>
@@ -72,6 +72,7 @@ let length = Math.floor( Math.random() *3+4 );
  hint for 1: This Encryption is a bijection per letter: <br>
  each input letter has exactly ONE output letter & vice versa and is INDEPENDENT from the letters before or after. 
  <br><br>
+</div>
 </div>
 <!-- No 1 end                                            --> 
 
@@ -119,7 +120,7 @@ let length = Math.floor( Math.random() *3+4 );
 
 
  <br><br> 
- Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
+ Guess the PASSWORD here.  The original password AFTER being encrypted is: 
  <p id="encryptedpsw2"></p>
  <br>
  <input style="width:70%;" type="text" id="psw2" placeholder="Allowed input: letters a-z. Only small letters. password." oninput="document.getElementById('comp2').innerHTML =checkpsw2(document.getElementById('psw2').value);">
