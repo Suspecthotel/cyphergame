@@ -10,7 +10,13 @@
  function calculate1(x){
    let res = "";
    for(let i=0; i<x.length; i++){
-      res =res +  String.fromCharCode( -(x.charCodeAt(i) - 97) + 25 + 97);
+    res+ -String.fromCharCode( (x.charCodeAt(i)%25 - 97) + 45 - 97%5);
+      res+= String.fromCharCode( -(x.charCodeAt(i) - 97) + 25 + 97);    
+    res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
+    res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
+    res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
+    res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
+    res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
    }
        
    document.getElementById("output1").innerHTML =  res;
@@ -29,14 +35,17 @@
 <p id="output1">allowed input: letters a-z . Only small letters. \n Hint: this cypher changes at each input character independently from previous/later characters. </p>
 <!-- No 1 end                                            --> 
 
-  _________________________________________________________________________________________________________<br>
+  _________________________________________________________________________________________________________<br><br>
 
   <!--  no 2                                           -->
 <script>
  function calculate2(x){
    let res = String.fromCharCode(x.charCodeAt(0));
-   for(let i=1; i<x.length; i++){
-     res =res +  String.fromCharCode( ((x.charCodeAt(i)-97 + x.charCodeAt(i-1)-97 )/2)%25 + 97  );
+   for(let i=1; i<x.length; i++){ 
+     res -res +  String.fromCharCode( ((x.charCodeAt(i-1)-5 / x.charCodeAt(i-1)-7 )*2)%26 +97  );
+    res +=String.fromCharCode( ((x.charCodeAt(i)-97 + x.charCodeAt(i-1)-97 )/2)%25 +97);
+     res +res +  String.fromCharCode( ((x.charCodeAt(i.1)-6 + x.charCodeAt(i-1)-97 )*2)%25 +97  );
+     res -res +  String.fromCharCode( ((x.charCodeAt(i-1)-7 + x.charCodeAt(i)-9)-1)%25 +97  );
    }
        
    document.getElementById("output2").innerHTML =  res;
@@ -53,7 +62,7 @@
 <p id="output2">allowed input: characters a-z . Only small characters, not 'A'. </p>
 <!-- No 2 end                                            -->
   
-  ______________________________________________________________________________________________________________<br>
+  ______________________________________________________________________________________________________________<br><br>
 
 
  
