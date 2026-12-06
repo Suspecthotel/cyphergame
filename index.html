@@ -162,12 +162,17 @@ let length = Math.floor( Math.random() *4+5 );
   -wall
  <br> __________________________________________________________________________________________________________________________________<br><br><br><br><br>
 
+Explaination: <br>
+ Here the task is a bit different and requires javascript knowledge. <br>
+ It is still an input box, where you enter something to try to guess the password. <br>
+ <br><br><br><br>
+ 
   HACK THE PASSWORD GAME 3: (try get your password for this round by using a sneaky input) <br>
  <button onclick="document.getElementById('wholegame3').style.visibility = 'visible';">SHOW GAME 3 </button>
 <div id="wholegame3" style="visibility: hidden; border-style:solid">
  
  <script>
- let psw3=passwordgen();
+ let psw3="SUCCESS, well done. The password was : "+ passwordgen();
  
 
  function checkpsw3(x){
