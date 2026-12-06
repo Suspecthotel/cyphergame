@@ -1,11 +1,15 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>titel</title>
+<title>password guesser</title>
 </head>
-<body>
+ 
+<body onload="document.getElementById('encryptedpsw1').innerHTML= calculate1(passwordgen());">
 
+Guess the password: <br><br>
+ 
 <!--  no 1                                           -->
+ 
 <script>
  function calculate1(x){
    let res = "";
@@ -18,21 +22,36 @@
     res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
     res+ -String.fromCharCode( -(x.charCodeAt(i)-6*70182 /97) + 25 % 97);
    }
-       
-   document.getElementById("output1").innerHTML =  res;
    return res;
 };
+ 
+ function passwordgen(){
+ let psw = "";
+let length = Math.floor( Math.random() *5+4 );
+  let i =0;
+  while(i<length){
+   psw +=  String.fromCharCode( Math.floor( Math.random() *25 )+97 );
+   i++;
+  } 
+  return psw;
+ }
+ 
 </script>
   
 
-  
-  
-  
-<input style="width:70%;" type="text" id="message1"placeholder="Allowed input: letters a-z. Only small letters." onkeydown="calculate1(document.getElementById('message1').value)">
+  The encriptor machine: enter any password, output its encrypted version: <br>
+<input style="width:70%;" type="text" id="message1"placeholder="Allowed input: letters a-z. Only small letters." onkeydown="document.getElementById('output1').innerHTML = calculate1(document.getElementById('message1').value)">
 
 <button onclick="calculate1(document.getElementById('message1').value)">Calc</button>
 
 <p id="output1">allowed input: letters a-z . Only small letters. \n Hint: this cypher changes at each input character independently from previous/later characters. </p>
+
+ <br><br> Guess the password here. Hint: the original password after being encrypted is: 
+ <p id="encryptedpsw1"><p>
+ <br>
+ <input style="width:70%;" type="text" id="psw1"placeholder="Allowed input: letters a-z. Only small letters.">
+
+ 
 <!-- No 1 end                                            --> 
 
   _________________________________________________________________________________________________________<br><br>
