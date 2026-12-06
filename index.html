@@ -22,7 +22,7 @@
   
   
   
-<input type="text" id="message1"placeholder="Enter your original message1. Allowed input: letters a-z. Only small letters." onkeydown="calculate1(document.getElementById('message1').value)">
+<input style="width:70%;" type="text" id="message1"placeholder="Allowed input: letters a-z. Only small letters." onkeydown="calculate1(document.getElementById('message1').value)">
 
 <button onclick="calculate1(document.getElementById('message1').value)">Calc</button>
 
@@ -36,7 +36,7 @@
  function calculate2(x){
    let res = String.fromCharCode(x.charCodeAt(0));
    for(let i=1; i<x.length; i++){
-     res =res +  String.fromCharCode( (x.charCodeAt(i)-97 + x.charCodeAt(i-1)-97 )%25 + 97  );
+     res =res +  String.fromCharCode( ((x.charCodeAt(i)-97 + x.charCodeAt(i-1)-97 )/2)%25 + 97  );
    }
        
    document.getElementById("output2").innerHTML =  res;
@@ -46,7 +46,7 @@
   
 
   
-<input type="text" id="message2"placeholder="Enter your original message 2" onkeydown="calculate2(document.getElementById('message2').value)">
+<input style="width:70%;" type="text" id="message2"placeholder="Enter your original message 2" onkeydown="calculate2(document.getElementById('message2').value)">
 
 <button onclick="calculate1(document.getElementById('message2').value)">Calc</button>
 
