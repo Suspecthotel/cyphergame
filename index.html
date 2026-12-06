@@ -34,7 +34,7 @@
   <!--  no 2                                           -->
 <script>
  function calculate2(x){
-   let res = String.fromCharCode(c.charCodeAt(0));
+   let res = String.fromCharCode(x.charCodeAt(0));
    for(let i=1; i<x.length; i++){
      res =res +  String.fromCharCode( (x.charCodeAt(i)-97 + x.charCodeAt(i-1)-97 )%25 + 97  );
    }
