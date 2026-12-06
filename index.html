@@ -36,7 +36,7 @@ function checkpsw1(x){
  
  function passwordgen(){
  let psw = "";
-let length = Math.floor( Math.random() *3+3 );
+let length = Math.floor( Math.random() *3+4 );
   let i =0;
   while(i<length){
    psw +=  String.fromCharCode( Math.floor( Math.random() *25 )+97 );
@@ -136,7 +136,7 @@ let length = Math.floor( Math.random() *3+3 );
 
  function checkpsw3(x){
 let ret="";
-eval( "if(x== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+x;}");
+eval( "if("+x+"== psw3){ret = 'TRUE, it was '+ psw3} else{ ret ='NOT EQUAL to '+"+x+";}");
 return ret;
  }
   
