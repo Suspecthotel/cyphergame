@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>titel</title>
+</head>
+<body>
+  
+<script>
+ function calculate(x){
+   let res = "";
+   for(let i=0; i<x.length; i++){
+     res =res +  String.fromCharCode( -(x.charCodeAt(i) - 97) + 25 + 97);
+   }
+       
+   document.getElementById("output").innerHTML =  res;
+   return res;
+};
+</script>
+  
+
+  
+  
+<input type="text" id="message"placeholder="Enter your original message">
+
+<button onclick="calculate(document.getElementById('message').value)">Calc</button>
+
+<p id="output">\n</p>
+  
+
+  
+</body>
+</html>
