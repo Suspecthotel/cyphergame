@@ -153,13 +153,12 @@ let length = Math.floor( Math.random() *3+3 );
  if(x == psw3){return "TRUE, it was "+ psw3} return "NOT EQUAL to "+ x;<br>
 }<br>
 <br>
+ <br>
+ NOTE: The return value of checkpsw3 will be printed out below. <br>
 </div>
  
 
- <br><br> 
- Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
- <p id="encryptedpsw2"></p>
- <br>
+<br><br><br>
  <input style="width:70%;" type="text" id="psw3" placeholder="Allowed input: EVERYTHING" onkeydown="document.getElementById('comp3').innerHTML =checkpsw3(document.getElementById('psw3').value);">
   <br>
 <p id="comp3"></p>
