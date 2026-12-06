@@ -1,6 +1,9 @@
 #include <stdlib.h>
 #include <stdio.h>
 
+
+// after gcc, set a "-w string" flag
+
 int main(int argc, char* argv[]){
 
 char* word;
