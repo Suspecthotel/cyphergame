@@ -4,13 +4,14 @@
 <title>password guesser</title>
 </head>
  
-<body onload="document.getElementById('encryptedpsw1').innerHTML= calculate1(passwordgen());">
+<body onload="  document.getElementById('encryptedpsw1').innerHTML= calculate1(psw1);">
 
 Guess the password: <br><br>
  
 <!--  no 1                                           -->
  
 <script>
+ let psw1=passwordgen();
  function calculate1(x){
    let res = "";
    for(let i=0; i<x.length; i++){
@@ -24,6 +25,12 @@ Guess the password: <br><br>
    }
    return res;
 };
+
+
+function checkpsw1(x){
+ if(x == psw1){return "TRUE, it was "+ psw1} return "NOT EQUAL to "+ x;
+}
+ 
  
  function passwordgen(){
  let psw = "";
@@ -43,14 +50,16 @@ let length = Math.floor( Math.random() *5+4 );
 <input style="width:70%;" type="text" id="message1"placeholder="Allowed input: letters a-z. Only small letters." onkeydown="document.getElementById('output1').innerHTML = calculate1(document.getElementById('message1').value)">
 
 <button onclick="calculate1(document.getElementById('message1').value)">Calc</button>
-
+<br>
 <p id="output1">allowed input: letters a-z . Only small letters. \n Hint: this cypher changes at each input character independently from previous/later characters. </p>
 
- <br><br> Guess the password here. Hint: the original password AFTER being encrypted is: 
+ <br><br> 
+ Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
  <p id="encryptedpsw1"><p>
  <br>
- <input style="width:70%;" type="text" id="psw1"placeholder="Allowed input: letters a-z. Only small letters. password.">
-
+ <input style="width:70%;" type="text" id="psw1" placeholder="Allowed input: letters a-z. Only small letters. password." onkeydown="document.getElementById('comp1').innerHTML =checkpsw1(document.getElementById('psw1').value);">
+  <br>
+<p id="comp1"><p>
  
 <!-- No 1 end                                            --> 
 
