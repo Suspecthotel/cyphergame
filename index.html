@@ -7,9 +7,11 @@
 <body onload="document.getElementById('encryptedpsw1').innerHTML= calculate1(psw1);  document.getElementById('encryptedpsw2').innerHTML= calculate2(psw2);">
 
 Guess the password: <br><br>
- 
-<!--  no 1                                           -->
  GUESS THE PASSWORD NO 1: <br>
+  <button onclick="document.getElementById('wholegame1').style.visibility = 'visible';">SHOW GAME 1</button>
+<div id="wholegame1" style="visibility: hidden; border-style:solid">
+<!--  no 1                                           -->
+
 <script>
  let psw1=passwordgen();
  function calculate1(x){
@@ -55,12 +57,12 @@ let length = Math.floor( Math.random() *3+3 );
 
  <br><br> 
  Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
- <p id="encryptedpsw1"><p>
+ <p id="encryptedpsw1"></p>
  <br>
  <input style="width:70%;" type="text" id="psw1" placeholder="Allowed input: letters a-z. Only small letters. password." onkeydown="document.getElementById('comp1').innerHTML =checkpsw1(document.getElementById('psw1').value);">
   <br>
-<p id="comp1"><p>
- 
+<p id="comp1"></p>
+</div>
 <!-- No 1 end                                            --> 
 
  <br><br><br><p>__________________________________________________________________________________________________________________________________</p>p<br>
@@ -71,7 +73,9 @@ let length = Math.floor( Math.random() *3+3 );
   -wall
  <br> __________________________________________________________________________________________________________________________________<br><br><br><br><br>
 
-
+   GUESS THE PASSWORD NO 2: <br>
+ <button onclick="document.getElementById('wholegame2').style.visibility = 'visible';">SHOW GAME 2</button>
+<div id="wholegame2" style="visibility: hidden; border-style:solid">
   <!--  no 2                                           -->
 <script>
  let psw2=passwordgen();
@@ -94,7 +98,6 @@ let length = Math.floor( Math.random() *3+3 );
 
 </script>
 
-   GUESS THE PASSWORD NO 2: 
  <br>
 
    The encriptor machine: enter any password, output its encrypted version: <br>
@@ -107,17 +110,63 @@ let length = Math.floor( Math.random() *3+3 );
 
  <br><br> 
  Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
- <p id="encryptedpsw2"><p>
+ <p id="encryptedpsw2"></p>
  <br>
  <input style="width:70%;" type="text" id="psw2" placeholder="Allowed input: letters a-z. Only small letters. password." onkeydown="document.getElementById('comp2').innerHTML =checkpsw2(document.getElementById('psw2').value);">
   <br>
-<p id="comp2"><p>
-<!-- No 2 end                                            -->
-  
- <br><br><br> _____________________________________________________________________________________________________________________________________________<br><br>
+<p id="comp2"><p>  
 
+</div>
+<!-- No 2 end                                            -->
+   <br><br><br><p>__________________________________________________________________________________________________________________________________</p>p<br>
+ -wall
+ <br>__________________________________________________________________________________________________________________________________<br>
+  -wall 
+ <br>__________________________________________________________________________________________________________________________________<br>
+  -wall
+ <br> __________________________________________________________________________________________________________________________________<br><br><br><br><br>
+
+  HACK THE PASSWORD GAME 3: (try get your password for this round by using a sneaky input) <br>
+ <button onclick="document.getElementById('wholegame3').style.visibility = 'visible';">SHOW GAME 3 </button>
+<div id="wholegame3" style="visibility: hidden; border-style:solid">
+ 
+ <script>
+ let psw3=passwordgen();
+ 
+
+ function checkpsw3(x){
+ if(x == psw3){return "TRUE, it was "+ psw2} return "NOT EQUAL to "+ x;
+}
+  
+</script>
+
+
+
+
+ <button onclick="document.getElementById('code3').style.visibility = 'visible';">SHOW THE JAVASCRIPT CODE FOR TASK 3 </button>
+<div id="code3" style="visibility: hidden; border-style:solid">
+ 
+<br>
+ let psw3=passwordgen(); <br>
+<br>
+ function checkpsw3(x){<br>
+ if(x == psw3){return "TRUE, it was "+ psw3} return "NOT EQUAL to "+ x;<br>
+}<br>
+<br>
+</div>
+ 
+
+ <br><br> 
+ Guess the PASSWORD here. Hint: the original password AFTER being encrypted is: 
+ <p id="encryptedpsw2"></p>
+ <br>
+ <input style="width:70%;" type="text" id="psw3" placeholder="Allowed input: EVERYTHING" onkeydown="document.getElementById('comp3').innerHTML =checkpsw3(document.getElementById('psw3').value);">
+  <br>
+<p id="comp3"></p>
 
  
-  
+</div>
+
+  <br><br>  <br><br>  <br><br>  <br><br>  <br><br> 
 </body>
 </html>
